@@ -1,0 +1,3 @@
+.csproj (or csharp project file ) -->
+it tell how your project is build and run and which setings and dependencies are required for it.
+
