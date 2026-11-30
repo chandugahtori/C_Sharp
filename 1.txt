@@ -1,3 +1,25 @@
 .csproj (or csharp project file ) -->
 it tell how your project is build and run and which setings and dependencies are required for it.
 
+
+Generic vs Non-Generic Collections --?
+    Non-Generic= IEnumerable, ICollection, IList 
+        these all without <T> are Non-Generic Collections
+        they store everything in the form of object, here used boxing and unboxing (which makes performance slow) and 
+        having more chances of type error on runtime.
+    Generic= IEnumerable<T>, ICollection<T>, IList<T>
+        these are Generic here <T> means type (So these are type safe) and also they are fast.
+        their is no boxing and unboxing because data is not stored in the form of object (unless you explicltly declare it List<object>).
+
+    Hierarchy -->
+        IEnumerable<T>  ➔  ICollection<T>  ➔  IList<T>
+        IEnumerable = it is only for basic operations gives read only operations
+                        we can use it for Iterate(for each), when using LINQ queries
+        ICollection = it inherits IEnumerable means with Iteration 
+                        we can do .Add(item), .Remove(item), .Clear(), .Contain(item)
+                        but here we can't access by index-based
+        IList = it inherits ICollection 
+                    and it provides indexing example : List[0]
+                    .Insert(index, item)
+                    .RemoveAt(index)
+                    .IndexOf(item)

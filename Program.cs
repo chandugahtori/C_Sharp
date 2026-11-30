@@ -1,5 +1,7 @@
-﻿using Oops;
-using Inheritance;
+﻿// using Oops;
+// using Inheritance;
+// using Abstraction;
+using Encapsulation;
 
 class Program
 {
@@ -14,9 +16,26 @@ class Program
 
 
 
-        // Inheritance -->
-        permanentEmployee obj = new permanentEmployee();                
-        obj.Experience = 5;
-        obj.calculateSalary();
+        // // Inheritance -->
+        // permanentEmployee obj = new permanentEmployee();                
+        // obj.Experience = 5;
+        // obj.calculateSalary();
+
+
+        // // Abstraction -->
+        // permanentEmployee obj = new permanentEmployee();
+        // obj.Experience = 5;
+        // obj.calculateSalary();
+        // obj.calculateBonus();   
+        // obj.welcome(); // calling the overridden method in derived class
+
+
+        // Encapsulation -->
+        Employee obj = new Employee();
+        obj.Experience = 5; 
+
+    
+    
+    
     }
 }
